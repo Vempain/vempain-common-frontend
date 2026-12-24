@@ -2506,7 +2506,7 @@ __metadata:
     typescript-eslint: "npm:^8.76.0"
   peerDependencies:
     "@ant-design/icons": ^6.3.4
-    "@vempain/vempain-auth-frontend": ^2.3.5
+    "@vempain/vempain-auth-frontend": ^2.4.3
     antd: ^6.6.5
     axios: ^1.20.0
     leaflet: ^1.9.4
